@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_api" android:title="Charger des tâches depuis API REST" />
+    <item android:id="@+id/menu_notification" android:title="Afficher une notification" />
+    <item android:id="@+id/menu_share" android:title="Partager l'application" />
+    <item android:id="@+id/menu_about" android:title="À propos" />
+</menu>

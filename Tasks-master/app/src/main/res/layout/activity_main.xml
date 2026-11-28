@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFF1F1">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/appThemeColor" app:title="Task Manager"
+        app:titleTextColor="@color/white" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="vertical" android:padding="16dp">
+        <TextView android:id="@+id/noDataTv" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Aucune tâche. Appuyez sur + pour commencer." android:textSize="16sp" android:textColor="#777777"
+            android:gravity="center" android:padding="18dp" android:visibility="gone" />
+        <ListView android:id="@+id/taskListView" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:divider="#E5BDBD" android:dividerHeight="8dp"
+            android:paddingBottom="8dp" android:clipToPadding="false" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/homeFabButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end"
+            android:layout_margin="8dp" android:src="@drawable/ic_add" app:backgroundTint="@color/appThemeColor" app:tint="@color/white" />
+    </LinearLayout>
+</LinearLayout>
